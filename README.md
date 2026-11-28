@@ -1,4 +1,18 @@
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:4680a5e5950f7d417a916b0ca43df777396af33b98c9d40424c628d08c4f6615 -->
+
 # minicurso-devops
+
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:b9e81c8ddd4a2128241eac26d6416c758907e1082a538775beace8333838a459 -->
+
+A **Serviço Fácil** conecta pessoas a oportunidades de trabalho. Consulte [APLICACAO.md](APLICACAO.md) para conhecer as funcionalidades, a arquitetura, a execução e a publicação do projeto.
+
+<!-- /coderabbit-ai-generated:v1 -->
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 - [Introdução](#introdução-à-devops-falando-sobre-jogos)
 - [Ferramentas](#ferramentas)

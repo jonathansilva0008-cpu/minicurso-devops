@@ -3,7 +3,7 @@ name: minicurso-devops-prod
 services:
   # Nossa Aplicação
   api:
-    image: "jojas/minicurso-devops"
+    image: "${APP_IMAGE:?Defina APP_IMAGE no arquivo .env}"
     container_name: fastapi-minicurso-prod
     ports:
       - "8000:8000"
@@ -27,6 +27,7 @@ services:
     volumes:
       # Persistência: Se apagar o container, os dados ficam salvos nesse volume
       - postgres_data:/var/lib/postgresql/data
+      - ./sql/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
     healthcheck:
       test: [ "CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}" ]
       interval: 5s
